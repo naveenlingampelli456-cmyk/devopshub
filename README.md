@@ -42,4 +42,4 @@ ArgoCD/
 Jenkins-Pipeline/
 Prometheus-Grafana/
 Ansible/
-```
+```.
